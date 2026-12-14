@@ -15,6 +15,10 @@ I come from enterprise network troubleshooting and I’m interested in first- an
 
 ![React Native, Expo, TypeScript, Supabase, WebRTC, ESLint, Next.js, Tailwind CSS, Prisma, Vercel, Stripe and Zod](assets/toolkit.svg)
 
+### Recently played on Spotify
+
+![My most recently played song on Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ni2rr8jtg8q3y25uz8940wk47&count=1&now_playing=0)
+
 ### Contribution snake
 
 <picture>
