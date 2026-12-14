@@ -1,5 +1,7 @@
 # Hey, I’m Peterson 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=rwashmwai&label=Profile%20views&color=007ec6&style=flat)
+
 ![Peterson Mwai · IT support and network troubleshooting](assets/header.svg)
 
 I come from enterprise network troubleshooting and I’m interested in first- and second-line IT support. I like the part of troubleshooting where a vague report becomes a specific question you can test.
