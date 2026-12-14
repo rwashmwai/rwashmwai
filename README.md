@@ -11,9 +11,9 @@ I come from enterprise network troubleshooting and I’m interested in first- an
 | [**SignalwiseAI**](https://github.com/rwashmwai/it-support-portfolio#signalwiseai--network-audit-reporting-pilot) | Follow a meeting-room connectivity issue from the first observation to the checks an engineer would run next. |
 | [**Intent**](https://github.com/rwashmwai/it-support-portfolio#intent--mobile-app-prototype) | Walk through sign-in, profiles and messaging in a mobile prototype built with React Native, Expo and TypeScript. |
 
-### Mobile toolkit
+### Project toolkit
 
-![React Native, Expo and TypeScript](assets/toolkit.svg)
+![React Native, Expo, TypeScript, Supabase, WebRTC, ESLint, Next.js, Tailwind CSS, Prisma, Vercel, Stripe and Zod](assets/toolkit.svg)
 
 ### Contribution snake
 
